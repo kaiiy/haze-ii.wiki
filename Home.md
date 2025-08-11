@@ -1,1 +1,1 @@
-Welcome to the haze-ii wiki!
+HAZE IIのヒントページです。
